@@ -60,7 +60,7 @@ Github repository link: https://github.com/ThomasMBury/fatenet
 Dataset link: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802
 Used model: CNN + LSTM
 
-![[btae525.pdf]]
+![[papers/btae525.pdf]]
 
 This paper focus on predicting cell fate specially detecting critical point for a cell.
 The central research question is:
@@ -116,11 +116,11 @@ Each dynamical system consists of the **normal form for a [[Bifurcation]]** and 
 
 ##### 2.1.1. Different types of bifurcations
 1. Fold bifurcation: Two equilibrium states approach each other and eventually disappear when a parameter crosses a critical value
-![[Pasted image 20261221112050.png]]
+![[images/Pasted image 20261221112050.png]]
 
 2. Transcritical bifurcation: Two equilibrium branches intersect and exchange their stability.
-![[Pasted image 20261221112827.png]]
+![[images/Pasted image 20261221112827.png]]
 
 3. The model framework for the Pitchfrod bifurcation is
-![[Pasted image 20261221113134.png]]
+![[images/Pasted image 20261221113134.png]]
 
