@@ -116,10 +116,10 @@ Each dynamical system consists of the **normal form for a [[Bifurcation]]** and 
 
 ##### 2.1.1. Different types of bifurcations
 1. Fold bifurcation: Two equilibrium states approach each other and eventually disappear when a parameter crosses a critical value
-[fold bifurcation formula](images/Pasted image 20261221112050.png)
+[fold bifurcation formula](images/PastedImage20261221112050.png)
 
 2. Transcritical bifurcation: Two equilibrium branches intersect and exchange their stability.
-[transcritical bifurcation formula](images Pasted image 20261221112827.png)
+[transcritical bifurcation formula](images/PastedImage20261221112827.png)
 
 3. The model framework for the Pitchfrod bifurcation is
-[pitchfrod bifurcation formula](images/Pasted image 20261221113134.png)
+[pitchfrod bifurcation formula](images/PastedImage20261221113134.png)
