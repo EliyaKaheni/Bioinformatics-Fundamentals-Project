@@ -57,7 +57,7 @@ OK. I think I've found one.
 ### FateNet: an integration of dynamical system and deep learning for cell fate prediction
 
 - Github repository link: https://github.com/ThomasMBury/fatenet
-- Dataset link: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802
+- [Dataset](dataset.md) link: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802
 - Used model: CNN + LSTM
 
 [The article](papers/btae525.pdf)
